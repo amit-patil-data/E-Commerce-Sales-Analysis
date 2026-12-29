@@ -21,7 +21,7 @@ The objective is to explore sales performance, identify business trends, and pre
 
 ## 📈 Dashboard
 The Excel workbook contains the data analysis and dashboard.
-
+![E-Commerce Sales Dashboard](./E-Commerce-Sales-Dashboard.png)
 ## 📂 Project File
 Excel_Ecommerce_100K_Orders_Analytics_Professional_Dashboard.xlsx
 
